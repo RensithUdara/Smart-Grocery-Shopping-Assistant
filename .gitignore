@@ -300,7 +300,4 @@ dist/
 
 # Local development files
 .local/
-.env
-.env.*
-.env.local
-.env.production
+config.bat
